@@ -1,11 +1,11 @@
-## Agile/Scrum
+=Agile/Scrum=
 Our team uses a textbook Scrum method for prioritizing, estimating, and completing work.  This method provides a good amount of protection so that developers get long blocks of uninterrupted time to do their work, but is still flexible enough to respond to the changing priorities of our leadership and sales teams.
 
 Our backlog is made up of prioritized User Stories.  A User Story is the smallest amount of work that has value to the customer/user.  Our goal is to take all the work necessary for the creation and maintenance of our product and break it down to chunks of work that are manageable for the developers.
 
 Our team has decided that our User Stories must have the following:
 
-### User Story
+==User Story==
 The User Story should have a statement that lets the engineer know who wants the functionality, exactly what they want, and why they want it.
 
 For example: As a WF portal user, I want to be able download offering information in PDF format so that I can share it with my customers in both electronic and paper form.
