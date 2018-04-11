@@ -1,0 +1,6 @@
+# Communication
+We have the great fortune of being colocated which means most of our communication is done in person.  We expect that every effort will be made to attend sprint planning, retrospective, and daily standup meetings.
+
+Outside of actual face-to-face talking, we use Slack as our chat client.  There are three main channels that developers should be in.  The main channel that you should be interested in is DevMain - this is the channel for all technical discussion that relates to our product.  After that, be in General channel - this is for all random chat and memes.  Our meme game is fairly weak, and we could use some help in this area. Finally, there is the Personal Status channel - this is just for letting the team know when/if you’ll be late of out of the office.
+
+For tracking and communicating work progress, we use Rally.  This lets us see progress toward our overall software goal, but also lets us break down work to very manageable tasks that the engineering team can effectively discuss and complete.
