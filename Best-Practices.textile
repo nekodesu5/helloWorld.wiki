@@ -1,5 +1,5 @@
 ## Agile/Scrum
-Our team uses a textbook Scrum method for prioritizing, estimating, and completing work.  This method provides a good amount of protection so that developers get long blocks of uninterupted time to do their work, but is still flexible enough to respond to the changing priorities of our leadership and sales teams.
+Our team uses a textbook Scrum method for prioritizing, estimating, and completing work.  This method provides a good amount of protection so that developers get long blocks of uninterrupted time to do their work, but is still flexible enough to respond to the changing priorities of our leadership and sales teams.
 
 Our backlog is made up of prioritized User Stories.  A User Story is the smallest amount of work that has value to the customer/user.  Our goal is to take all the work necessary for the creation and maintenance of our product and break it down to chunks of work that are manageable for the developers.
 
