@@ -8,4 +8,4 @@
 
 [Agile/Scrum](https://github.com/nekodesu5/helloWorld/wiki/Best-Practices##Agile)
 
-[Agile/Scrum](https://github.com/nekodesu5/helloWorld/wiki/Best-Practices##Tasks)
+[Tasks](https://github.com/nekodesu5/helloWorld/wiki/Best-Practices##Tasks)
