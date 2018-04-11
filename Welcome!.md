@@ -1,4 +1,3 @@
-# Welcome
 Welcome to the WealthForge development team!
 
 In front of you is a rare opportunity.  In 2015 there were about 7 million open job positions for some form of computer programming.  Every year in the US there are about 30,000 computer science degrees awarded to students.  That number doesn’t include the number of hobbyists and self taught programmers.  Despite the enormous demand for and supply of people capable of programming, most software created is narrow, specific, and internal.
