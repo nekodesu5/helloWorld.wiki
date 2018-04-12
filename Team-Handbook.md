@@ -2,7 +2,7 @@
 
 [I'm a relative reference to a repository file](https://github.com/nekodesu5/helloWorld/wiki/Team-Handbook/Part2)
 
-[I'm a reference-style link](# Part 2)
+[I'm a reference-style link](https://github.com/nekodesu5/helloWorld/wiki/Team-Handbook#_Part_2)
 
 Welcome
 Part 2
