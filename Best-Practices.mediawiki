@@ -27,7 +27,7 @@ Good: Users are able to log in with three clicks or fewer
 Bad: Users can find their info quickly.
 Good: From the landing page, users can access profile info, offering information, client info, or broker dealer info with a single click.
 
-==Task==
+==Task bologna==
 A user story may take more than one engineer to complete.  It is governed by value to the user/customer.  That is to say, it may be bigger than we like, but it is designed to capture business value.  A large User Story may require the work of three different engineers because it touches on three or more skillsets to deliver the value.
 
 A task is different.  A task is owned by only one engineer.  A task is the smallest logical unit of work that advances our work toward completing a User Story.  A large User Story may have dozens of different tasks.
