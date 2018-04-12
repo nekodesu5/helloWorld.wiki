@@ -1,4 +1,7 @@
-Table of Contents
+## Table of Contents
+
+[I'm a relative reference to a repository file](../blob/master/LICENSE)
+[I'm a reference-style link][# Part 2]
 Welcome
 Part 2
 
