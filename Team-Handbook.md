@@ -1,6 +1,6 @@
 ## Table of Contents
 
-[I'm a relative reference to a repository file](https://github.com/nekodesu5/helloWorld/wiki/Team-Handbook/Part2)
+
 
 [I'm a reference-style link](https://github.com/nekodesu5/helloWorld/wiki/Team-Handbook#Part2)
 
@@ -22,4 +22,4 @@ The buying and selling of equity in privately held companies is a highly regulat
 
 WealthForge is different because we seek to streamline this process by guiding issuers through the process of offering private securities, making this information available to investors, and automating the due-diligence process for all parties.
 
-# Part 2
+[Part 2](P2)
