@@ -22,7 +22,7 @@ The buying and selling of equity in privately held companies is a highly regulat
 
 WealthForge is different because we seek to streamline this process by guiding issuers through the process of offering private securities, making this information available to investors, and automating the due-diligence process for all parties.
 
-[P2]Test
+[Part 2][P2]
 
 
 
