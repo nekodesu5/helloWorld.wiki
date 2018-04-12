@@ -2,7 +2,7 @@
 
 
 
-[I'm a reference-style link](...Team-Handbook#P2)
+[I'm a reference-style link](Team-Handbook#P2)
 
 Welcome
 Part 2
@@ -22,4 +22,6 @@ The buying and selling of equity in privately held companies is a highly regulat
 
 WealthForge is different because we seek to streamline this process by guiding issuers through the process of offering private securities, making this information available to investors, and automating the due-diligence process for all parties.
 
-[Part 2][P2]
+[P2]Test
+P2
+
