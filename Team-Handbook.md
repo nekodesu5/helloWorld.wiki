@@ -2,7 +2,7 @@
 
 
 
-[I'm a reference-style link](...nekodesu5/helloWorld/wiki/Team-Handbook#P2)
+[I'm a reference-style link](...Team-Handbook#P2)
 
 Welcome
 Part 2
